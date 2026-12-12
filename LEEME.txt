@@ -1,0 +1,2 @@
+SMART CLOSET V12 / ADAPTIVE STYLIST
+Subir index.html, manifest.webmanifest, sw.js e iconos PNG a la raíz del mismo repositorio GitHub Pages. No subir el ZIP comprimido. El QR no cambia. Conserva el almacenamiento previo (clave v2); el perfil de aprendizaje se incluye en la copia JSON. Si tenías V11 instalada, abre la web conectada y recarga para actualizar la caché. Los datos se guardan localmente, sin sincronización. Modelo adaptativo de reglas y señales de uso, no una red neuronal. CLIP requiere descarga y validación aparte.
