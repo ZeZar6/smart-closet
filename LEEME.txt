@@ -1,4 +1,13 @@
-SMART CLOSET V15 — AR & AVATAR STUDIO
-Sube index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png a la raíz del mismo repositorio GitHub Pages. No subas el ZIP.
-Espejo AR: requiere HTTPS, permiso de cámara y acceso a jsDelivr y Google Storage para MediaPipe. La demo no usa cámara ni modelo. El avatar funciona localmente. Las superposiciones y geometrías son aproximadas, no estiman tallas.
-Los perfiles de V13 se conservan; el avatar se incluye en el inventario de la copia JSON. La cámara no se graba automáticamente.
+SMART CLOSET V19 — CINEMATIC EXPERIENCE
+
+Publicación en GitHub Pages
+1. Extrae el ZIP en una carpeta nueva.
+2. En ZeZar6/smart-closet, Add file > Upload files.
+3. Sube index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png y la carpeta assets completa (sin alterar su estructura).
+4. Commit changes. No es necesario subir LEEME.txt.
+5. Comprueba https://zezar6.github.io/smart-closet/?v=19. El QR anterior sigue siendo válido.
+
+La película está en assets/films/smart-closet.mp4. La portada está en assets/films/poster.jpg.
+La PWA conserva en caché la interfaz y la portada. El vídeo se solicita por red y puede descargarse para verlo sin conexión.
+Cortometraje conceptual 60 s, 960 x 540, H.264/AAC, audio original instrumental. Renderizado 3D por software a partir de la geometría existente; 10 imágenes renderizadas/s, codificación 24 fps. No es un render fotorrealista de Blender ni una demostración física.
+Las cuentas y datos locales mantienen las claves de la V18. No borres datos del navegador al actualizar.
