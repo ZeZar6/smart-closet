@@ -1,2 +1,4 @@
-SMART CLOSET V12 / ADAPTIVE STYLIST
-Subir index.html, manifest.webmanifest, sw.js e iconos PNG a la raíz del mismo repositorio GitHub Pages. No subir el ZIP comprimido. El QR no cambia. Conserva el almacenamiento previo (clave v2); el perfil de aprendizaje se incluye en la copia JSON. Si tenías V11 instalada, abre la web conectada y recarga para actualizar la caché. Los datos se guardan localmente, sin sincronización. Modelo adaptativo de reglas y señales de uso, no una red neuronal. CLIP requiere descarga y validación aparte.
+SMART CLOSET V15 — AR & AVATAR STUDIO
+Sube index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png a la raíz del mismo repositorio GitHub Pages. No subas el ZIP.
+Espejo AR: requiere HTTPS, permiso de cámara y acceso a jsDelivr y Google Storage para MediaPipe. La demo no usa cámara ni modelo. El avatar funciona localmente. Las superposiciones y geometrías son aproximadas, no estiman tallas.
+Los perfiles de V13 se conservan; el avatar se incluye en el inventario de la copia JSON. La cámara no se graba automáticamente.
